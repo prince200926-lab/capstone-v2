@@ -1,0 +1,571 @@
+{
+  "2026-10-19": {
+    "T002": {
+      "status": "PRESENT",
+      "punchTime": "08:15:00",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.990Z"
+    },
+    "T004": {
+      "status": "PRESENT",
+      "punchTime": "08:16:14",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.990Z"
+    },
+    "T006": {
+      "status": "PRESENT",
+      "punchTime": "08:17:28",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.990Z"
+    },
+    "T009": {
+      "status": "PRESENT",
+      "punchTime": "08:18:49",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T010": {
+      "status": "PRESENT",
+      "punchTime": "08:19:56",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T012": {
+      "status": "PRESENT",
+      "punchTime": "08:19:03",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T013": {
+      "status": "PRESENT",
+      "punchTime": "08:20:10",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T014": {
+      "status": "PRESENT",
+      "punchTime": "08:20:17",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T015": {
+      "status": "PRESENT",
+      "punchTime": "08:21:24",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T016": {
+      "status": "PRESENT",
+      "punchTime": "08:21:31",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T022": {
+      "status": "PRESENT",
+      "punchTime": "08:23:59",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T023": {
+      "status": "PRESENT",
+      "punchTime": "08:24:06",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T025": {
+      "status": "PRESENT",
+      "punchTime": "08:25:20",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T026": {
+      "status": "PRESENT",
+      "punchTime": "08:25:27",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T028": {
+      "status": "PRESENT",
+      "punchTime": "08:26:41",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T029": {
+      "status": "PRESENT",
+      "punchTime": "08:27:48",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T031": {
+      "status": "PRESENT",
+      "punchTime": "08:28:02",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T032": {
+      "status": "PRESENT",
+      "punchTime": "08:28:09",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T003": {
+      "status": "PRESENT",
+      "punchTime": "08:15:07",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.990Z"
+    },
+    "T005": {
+      "status": "PRESENT",
+      "punchTime": "08:16:21",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.990Z"
+    },
+    "T007": {
+      "status": "PRESENT",
+      "punchTime": "08:17:35",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T008": {
+      "status": "PRESENT",
+      "punchTime": "08:18:42",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T017": {
+      "status": "PRESENT",
+      "punchTime": "08:22:38",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T019": {
+      "status": "PRESENT",
+      "punchTime": "08:22:45",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T020": {
+      "status": "PRESENT",
+      "punchTime": "08:23:52",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T024": {
+      "status": "PRESENT",
+      "punchTime": "08:24:13",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T027": {
+      "status": "PRESENT",
+      "punchTime": "08:26:34",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    },
+    "T030": {
+      "status": "PRESENT",
+      "punchTime": "08:27:55",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-10-19T08:41:22.991Z"
+    }
+  },
+  "2026-12-05": {
+    "T002": {
+      "status": "PRESENT",
+      "punchTime": "08:15:00",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T003": {
+      "status": "PRESENT",
+      "punchTime": "08:15:07",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T004": {
+      "status": "PRESENT",
+      "punchTime": "08:16:14",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T005": {
+      "status": "PRESENT",
+      "punchTime": "08:16:21",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T006": {
+      "status": "PRESENT",
+      "punchTime": "08:17:28",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T007": {
+      "status": "PRESENT",
+      "punchTime": "08:17:35",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T008": {
+      "status": "PRESENT",
+      "punchTime": "08:18:42",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T009": {
+      "status": "PRESENT",
+      "punchTime": "08:18:49",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T012": {
+      "status": "PRESENT",
+      "punchTime": "08:19:56",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T014": {
+      "status": "PRESENT",
+      "punchTime": "08:26:41",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.225Z"
+    },
+    "T017": {
+      "status": "PRESENT",
+      "punchTime": "08:27:48",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.225Z"
+    },
+    "T019": {
+      "status": "PRESENT",
+      "punchTime": "08:19:03",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T020": {
+      "status": "PRESENT",
+      "punchTime": "08:20:10",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T021": {
+      "status": "PRESENT",
+      "punchTime": "08:20:17",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T022": {
+      "status": "PRESENT",
+      "punchTime": "08:21:24",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T023": {
+      "status": "PRESENT",
+      "punchTime": "08:21:31",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T024": {
+      "status": "PRESENT",
+      "punchTime": "08:22:38",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T025": {
+      "status": "PRESENT",
+      "punchTime": "08:22:45",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T026": {
+      "status": "PRESENT",
+      "punchTime": "08:23:52",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T027": {
+      "status": "PRESENT",
+      "punchTime": "08:23:59",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T028": {
+      "status": "PRESENT",
+      "punchTime": "08:24:06",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T029": {
+      "status": "PRESENT",
+      "punchTime": "08:24:13",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T030": {
+      "status": "PRESENT",
+      "punchTime": "08:25:20",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T031": {
+      "status": "PRESENT",
+      "punchTime": "08:25:27",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T032": {
+      "status": "PRESENT",
+      "punchTime": "08:26:34",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.224Z"
+    },
+    "T001": {
+      "status": "PRESENT",
+      "punchTime": "08:27:55",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-04T19:20:11.225Z"
+    }
+  },
+  "2026-12-08": {
+    "T002": {
+      "status": "PRESENT",
+      "punchTime": "08:15:00",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T003": {
+      "status": "PRESENT",
+      "punchTime": "08:15:07",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T004": {
+      "status": "PRESENT",
+      "punchTime": "08:16:14",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T006": {
+      "status": "PRESENT",
+      "punchTime": "08:16:21",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T009": {
+      "status": "PRESENT",
+      "punchTime": "08:17:28",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T012": {
+      "status": "PRESENT",
+      "punchTime": "08:18:49",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T013": {
+      "status": "PRESENT",
+      "punchTime": "08:19:56",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T014": {
+      "status": "PRESENT",
+      "punchTime": "08:19:03",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T015": {
+      "status": "PRESENT",
+      "punchTime": "08:20:10",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T016": {
+      "status": "ON_LEAVE",
+      "reason": "Medical Leave",
+      "leaveId": "T016-2026-12-08-1796752884229",
+      "leaveStartDate": "2026-12-08",
+      "leaveEndDate": "2026-12-08",
+      "punchTime": null,
+      "punchType": null,
+      "recordedAt": "2026-12-08T18:01:24.229Z"
+    },
+    "T020": {
+      "status": "PRESENT",
+      "punchTime": "08:21:24",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T021": {
+      "status": "PRESENT",
+      "punchTime": "08:21:31",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T022": {
+      "status": "PRESENT",
+      "punchTime": "08:22:38",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T023": {
+      "status": "PRESENT",
+      "punchTime": "08:22:45",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T024": {
+      "status": "PRESENT",
+      "punchTime": "08:23:52",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T025": {
+      "status": "PRESENT",
+      "punchTime": "08:23:59",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T026": {
+      "status": "PRESENT",
+      "punchTime": "08:24:06",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T027": {
+      "status": "PRESENT",
+      "punchTime": "08:24:13",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T028": {
+      "status": "PRESENT",
+      "punchTime": "08:25:20",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T029": {
+      "status": "PRESENT",
+      "punchTime": "08:25:27",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T030": {
+      "status": "PRESENT",
+      "punchTime": "08:26:34",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T031": {
+      "status": "PRESENT",
+      "punchTime": "08:26:41",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T032": {
+      "status": "PRESENT",
+      "punchTime": "08:27:48",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T010": {
+      "status": "PRESENT",
+      "punchTime": "08:17:35",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T011": {
+      "status": "PRESENT",
+      "punchTime": "08:18:42",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    },
+    "T001": {
+      "status": "PRESENT",
+      "punchTime": "08:27:55",
+      "punchType": "CHECK_IN",
+      "deviceId": "BATCH_SYNC",
+      "recordedAt": "2026-12-08T18:02:07.974Z"
+    }
+  }
+}

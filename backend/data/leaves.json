@@ -1,0 +1,21 @@
+[
+  {
+    "id": "T016-2026-12-08-1796752884229",
+    "teacherId": "T016",
+    "teacherName": "Mrs. Fatima Mehta",
+    "department": "English",
+    "subjects": [
+      "English"
+    ],
+    "designation": "TGT",
+    "assignedClasses": [
+      "10B",
+      "9B",
+      "8B"
+    ],
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "reason": "Medical Leave",
+    "recordedAt": "2026-12-08T18:01:24.229Z"
+  }
+]

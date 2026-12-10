@@ -1,0 +1,177 @@
+/* ===== Tailwind CSS Directives ===== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    @apply text-slate-900 bg-slate-50;
+    letter-spacing: -0.011em;
+  }
+
+  html.dark body {
+    @apply text-slate-100 bg-slate-950;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  input, select, textarea {
+    @apply text-slate-900;
+  }
+
+  .dark input, .dark select, .dark textarea {
+    @apply text-slate-100;
+  }
+}
+
+/* ===== Custom Scrollbar Styling ===== */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.dark ::-webkit-scrollbar-track { background: #0f172a; }
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb { background: #475569; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* ===== Print Media Query for SubstitutionCircular ===== */
+/* Strips all non-essential UI when printing the circular */
+@media print {
+  /* Hide the sidebar, navbar, and all non-circular content */
+  nav,
+  aside,
+  .no-print,
+  .sidebar,
+  .top-navbar {
+    display: none !important;
+  }
+
+  /* Make the circular fill the page */
+  .print-circular {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20mm;
+    background: white;
+    color: black;
+    font-size: 12pt;
+  }
+
+  /* Clean table borders for print */
+  .print-circular table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  .print-circular th,
+  .print-circular td {
+    border: 1px solid #333;
+    padding: 6px 8px;
+    text-align: left;
+  }
+
+  .print-circular th {
+    background-color: #e5e7eb !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Remove shadows and rounded corners for print */
+  * {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}
+
+/* ===== Smooth Animations for Card Transitions ===== */
+/* Fade-in animation used when cards mount or status changes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Utility classes for animations */
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out both;
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 1.5s ease-in-out infinite;
+}
+
+/* Staggered animation delays for card grids */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.30s; }
+
+/* ===== Color Scheme Tokens (as Tailwind layers) ===== */
+@layer components {
+  /* Status-colored cards */
+  .card-present {
+    @apply border-l-4 border-green-500 bg-green-50;
+  }
+  .card-absent {
+    @apply border-l-4 border-red-500 bg-red-50;
+  }
+  .card-on-leave {
+    @apply border-l-4 border-amber-500 bg-amber-50;
+  }
+
+  /* Dashboard summary cards */
+  .summary-card {
+    @apply rounded-xl bg-white p-5 shadow-sm border border-slate-200
+           transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+  }
+}
